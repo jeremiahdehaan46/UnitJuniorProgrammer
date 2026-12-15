@@ -13,7 +13,7 @@ public class PlayerControler : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        //We'll move the vehicle forward 
-        transform.Translate(0, 0, 1);
+        // We'll move the vehicle forward
+        transform.Translate(Vector3.forward * Time.deltaTime*20);
     }
 }
