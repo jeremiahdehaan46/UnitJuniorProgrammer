@@ -13,6 +13,9 @@ public class FollowPlayer : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        // Update logic here if needed
+        if (Player != null)
+        {
+            transform.position = Player.transform.position;
+        }
     }
 }
