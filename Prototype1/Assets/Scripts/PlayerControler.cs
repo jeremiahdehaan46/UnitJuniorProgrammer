@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class PlayerControler : MonoBehaviour
 {
+    
+  public float speed = 5.0f;
+
     private const int Z = 1;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -14,6 +17,6 @@ public class PlayerControler : MonoBehaviour
     void Update()
     {
         // We'll move the vehicle forward
-        transform.Translate(Vector3.forward * Time.deltaTime*20);
+        transform.Translate(Vector3.forward * Time.deltaTime*speed);
     }
 }
